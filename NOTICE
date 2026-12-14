@@ -1,0 +1,29 @@
+Cross Clock (Android)
+Copyright 2026 CrossWare (Longzhen Li)
+
+This product includes software developed by CrossWare (Longzhen Li),
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+----------------------------------------------------------------------
+BRAND ASSETS NOTICE — ALL RIGHTS RESERVED
+----------------------------------------------------------------------
+The Apache License, Version 2.0 applies strictly to the source code.
+All brand assets — including, without limitation, the "Cross Clock"
+and "CrossWare" names, trademarks, app icons (ic_launcher / mipmap
+icon assets), logos, and Google Play / App Store promotional graphics
+and screenshots — remain Copyright © 2026 CrossWare (Longzhen Li), All
+Rights Reserved.
+
+In accordance with Section 6 of the Apache License, Version 2.0, you
+may not use these brand names, icons, or visual marks to endorse,
+promote, or publish derivative applications in a way that implies an
+official association with CrossWare or Cross Clock. Any fork or
+redistribution must replace the application name, application ID,
+and launcher icons with your own distinct branding.
+
+----------------------------------------------------------------------
+THIRD-PARTY DATA SERVICES
+----------------------------------------------------------------------
+Online city and time zone search relies on the Open-Meteo Geocoding
+API (https://open-meteo.com/). Redistributors and commercial forks
+must independently comply with Open-Meteo's API terms of use.

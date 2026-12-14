@@ -20,7 +20,7 @@ Cross Clock遵循了material design设计，适配了material you中的动态色
 #### 计划加入的功能：
 - [x] 世界时钟
 - [x] 闹钟
-- [ ] 定时器
+- [x] 定时器
 - [x] 秒表
 
 ## CrossWare
@@ -28,7 +28,7 @@ Cross Clock是CrossWare系列软件的首款软件，CrossWare项目致力于开
 ### CrossWare计划中软件（暂定名，更新中）
 + CrossClock
   - [x] Android
-  - [ ] IOS
+  - [x] iOS
 + CrossEditor
   - [ ] Andorid
   - [ ] IOS
@@ -47,3 +47,16 @@ Cross Clock是CrossWare系列软件的首款软件，CrossWare项目致力于开
 4. 严禁恶意代码与插件。
 5. 优化用户体验，杜绝侵入式广告，杜绝恶意弹窗。
 6. 软件内容与引用资源尊重作者版权。
+
+---
+
+## 第三方服务说明 / Third-Party Services
+
+- **城市与时区在线搜索**：除内置离线城市库外，在线搜索功能调用了 [Open-Meteo Geocoding API](https://open-meteo.com/)（仅通过 HTTPS 发送搜索关键词与语言参数）。如您基于本仓库代码进行二次分发或商业发布，请自行遵守 Open-Meteo 的官方使用条款。
+
+---
+
+## 开源协议与品牌版权声明 / License & Brand Assets
+
+- **源代码协议**：本仓库源代码基于 **[Apache License 2.0](LICENSE)** 开源。
+- **品牌资产保留所有权利**：`Apache-2.0` 协议**仅适用于源代码**；`Cross Clock` / `CrossWare` 名称、应用图标（`ic_launcher`）、徽标及 Google Play 商店宣传图等品牌资产归作者 **CrossWare (Longzhen Li)** 所有并保留全部权利（All Rights Reserved），详见 [NOTICE](NOTICE)。任何衍生版本或重新上架发布均须更换应用名称、包名及应用图标，不得冒充官方版本发布。
