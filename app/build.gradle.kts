@@ -7,14 +7,18 @@ plugins {
 
 android {
     namespace = "com.crossware.crossclock"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "com.crossware.crossclock"
         minSdk = 26
         targetSdk = 37
-        versionCode = 9
-        versionName = "4.0.1"
+        versionCode = 10
+        versionName = "4.0.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -76,6 +80,7 @@ dependencies {
     //Add support for Hilt
     implementation(libs.hilt.android)
     ksp(libs.hilt.android.compiler)
+    ksp(libs.kotlin.metadata.jvm)
 
     // ViewModel
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
@@ -94,4 +99,8 @@ dependencies {
     // Add support for navigation
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.hilt.navigation.compose)
+}
+
+configurations.configureEach {
+    resolutionStrategy.force(libs.kotlin.metadata.jvm)
 }

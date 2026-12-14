@@ -41,10 +41,8 @@ class AlarmRingtoneService : Service() {
         }
 
         fun stopRingtone(context: Context) {
-            val intent = Intent(context, AlarmRingtoneService::class.java).apply {
-                action = ACTION_STOP_ALARM
-            }
-            context.startService(intent)
+            val intent = Intent(context, AlarmRingtoneService::class.java)
+            context.stopService(intent)
         }
     }
 
@@ -93,8 +91,8 @@ class AlarmRingtoneService : Service() {
             .build()
 
         try {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                startForeground(24779, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                startForeground(24779, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_SYSTEM_EXEMPTED)
             } else {
                 startForeground(24779, notification)
             }
