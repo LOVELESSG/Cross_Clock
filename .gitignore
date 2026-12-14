@@ -1,14 +1,15 @@
-# Built application files
+# Built application & release export files
 *.apk
 *.aar
 *.ap_
 *.aab
 *.dex
+app/release/
+app/debug/
+output-metadata.json
 
-# Java class files
+# Java / Kotlin / Gradle build artifacts
 *.class
-
-# Generated build files
 bin/
 gen/
 out/
@@ -17,32 +18,50 @@ build/
 /*/build
 .gradle/
 .kotlin/
+.ksp/
+!gradle/wrapper/gradle-wrapper.jar
 
-# Local configuration
+# Local config, secrets & signing keys
 local.properties
-
-# Log files
-*.log
-
-# Android Studio / IntelliJ IDEA
-*.iml
-.idea/
-!.idea/codeStyles
-!.idea/copyright
-
-# Android Studio temp / capture files
-.navigation/
-captures/
-.externalNativeBuild
-.cxx
-
-# Signing files
+keystore.properties
+signing.properties
+secrets.properties
+.env
+.env.*
 *.jks
 *.keystore
+*.pepk
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Logs, crash dumps & profiling
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+captures/
+
+# IDE & Editor state
+*.iml
+.idea/
+.vscode/
+.navigation/
+.externalNativeBuild
+.cxx/
+*.swp
+*.swo
+*~
+*.orig
 
 # OS generated files
 .DS_Store
 .DS_Store?
+._*
+.Spotlight-V100
+.Trashes
 ehthumbs.db
 Icon?
 Thumbs.db
+Desktop.ini
